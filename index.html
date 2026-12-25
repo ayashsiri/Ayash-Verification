@@ -2,154 +2,125 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#030b18">
-<title>Ayash Sensy Pro | Secure Access</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050d1b">
+<title>Ayash Sensy Pro | Key Verification</title>
 <style>
-:root{
-  --bg:#030b18;--panel:#0d1e31;--panel-border:#123d4c;
-  --cyan:#00e3dc;--cyan2:#00cdbf;--text:#dbe7f4;
-  --muted:#71839a;--dim:#52647b;--gold:#f7c34b;
-}
+:root{--bg:#040b17;--panel:#101f35;--line:#263f59;--blue:#078cff;--cyan:#00dce7;--green:#00e0a4;--red:#ff667e;--text:#e8f2ff;--muted:#8295ad}
 *{box-sizing:border-box}
-html{min-height:100%;background:var(--bg)}
-body{
-  margin:0;min-height:100vh;color:var(--text);
-  background:radial-gradient(ellipse at 50% 13%,#09253a 0%,#041323 34%,#030b18 72%);
-  font-family:"Courier New",ui-monospace,monospace;letter-spacing:1.35px;
-}
-.page{width:min(100%,520px);margin:0 auto;padding:34px 20px 30px}
-.header{text-align:center;margin-bottom:28px}
-.logo{
-  width:90px;height:90px;margin:0 auto 18px;border-radius:50%;
-  display:flex;align-items:center;justify-content:center;
-  border:1px solid #104c59;color:var(--cyan);
-  background:radial-gradient(circle,#0a2738 0%,#061726 65%,#04111f 100%);
-  box-shadow:0 0 28px #00e3dc18,inset 0 0 22px #00e3dc0c;
-  font:900 62px/1 Arial,sans-serif;text-shadow:0 0 18px #00e3dc55;
-}
-.brand{font-size:18px;letter-spacing:4px;font-weight:700;margin:0 0 9px}
-.tagline{font-size:8px;letter-spacing:3px;color:#657890;margin:0}
-.stepper{display:flex;align-items:center;gap:12px;margin:0 0 28px;padding:0 1px}
-.step-number,.step-done{
-  flex:0 0 30px;width:30px;height:30px;border-radius:50%;
-  display:grid;place-items:center;font-size:12px
-}
-.step-number{border:2px solid var(--cyan);color:var(--cyan)}
-.step-done{border:2px solid #314a64;color:#b5c6d9;font-size:15px}
-.step-label{white-space:nowrap;font-size:8px;letter-spacing:2px;color:#8b9aaf}
-.step-line{height:1px;flex:1;background:#38516a}
-.card{
-  padding:23px 20px 18px;border:1px solid var(--panel-border);
-  border-radius:22px;background:linear-gradient(145deg,#102238 0%,#0b1b2d 100%);
-  box-shadow:0 18px 45px #0005,inset 0 1px #ffffff08;
-}
-h2{font-size:15px;line-height:1.42;letter-spacing:1.8px;margin:0 0 17px;font-weight:700}
-.description{font-size:9px;line-height:2.15;letter-spacing:1.25px;color:#71839a;margin:0 0 21px}
-.features{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:14px}
-.features li{display:flex;align-items:flex-start;gap:12px;color:#8192a8;font-size:9px;line-height:1.85}
-.arrow{font-family:Arial,sans-serif;color:var(--cyan);font-size:18px;line-height:15px;font-weight:bold}
-.warning{
-  display:flex;gap:11px;align-items:flex-start;padding:14px 12px;
-  border:1px solid #28394b;border-radius:15px;background:#151d29;
-  margin:0 0 20px;box-shadow:inset 0 1px #ffffff05
-}
-.warning-icon{font-family:Arial,sans-serif;font-size:18px;line-height:1}
-.warning-title{color:var(--gold);font-size:9px;letter-spacing:1.3px;margin:1px 0 7px;font-weight:bold}
-.warning-copy{font-size:8px;line-height:1.85;letter-spacing:1.05px;color:#8795a8;margin:0}
-.continue{
-  width:100%;min-height:52px;border:0;border-radius:30px;cursor:pointer;
-  color:#00151d;background:linear-gradient(100deg,#08c7df 0%,#00d5b4 100%);
-  font-family:Arial,sans-serif;font-size:11px;font-weight:900;letter-spacing:1.15px;
-  box-shadow:0 7px 24px #00d9c52b;transition:transform .15s,filter .15s
-}
-.continue:active{transform:scale(.985);filter:brightness(.94)}
-.continue:disabled{opacity:.65;cursor:wait}
-.hint{text-align:center;color:#63758c;font-size:8px;letter-spacing:1px;margin:14px 0 0}
-.message{display:none;margin-top:13px;padding:11px 12px;border:1px solid #25485a;border-radius:11px;color:#b8c9d9;font-size:9px;line-height:1.7;overflow-wrap:anywhere}
-.message.show{display:block}
-.footer{text-align:center;color:#3d526a;font-size:8px;letter-spacing:2px;margin-top:24px}
-@media(max-width:360px){.page{padding:25px 15px}.card{padding:20px 16px}.brand{font-size:16px}.logo{width:82px;height:82px}}
+body{margin:0;min-height:100vh;padding:28px 16px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 8%,#102e4c 0,#071629 43%,#030914 100%);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+.wrap{width:min(100%,440px)}
+.top{text-align:center;margin-bottom:22px}
+.logo{width:76px;height:76px;margin:0 auto 14px;border-radius:24px;display:grid;place-items:center;font-size:37px;font-weight:900;color:#001b2b;background:linear-gradient(135deg,var(--cyan),var(--blue));box-shadow:0 12px 35px #078cff35}
+.brand{font-size:20px;font-weight:900;letter-spacing:2.5px;margin:0 0 7px}
+.sub{font-size:9px;letter-spacing:3px;color:#8aa1bb;margin:0}
+.card{border:1px solid var(--line);border-radius:22px;padding:24px 21px;background:linear-gradient(145deg,#122740,#0b192c);box-shadow:0 24px 60px #0006}
+.eyebrow{font-size:9px;letter-spacing:2.5px;color:var(--cyan);font-weight:800;margin-bottom:18px}
+.status{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#00e0a416;border:1px solid #00e0a45c;color:var(--green);font-size:22px;margin-bottom:17px}
+h1{font-size:22px;line-height:1.25;margin:0 0 10px}
+.desc{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 22px}
+.btn{width:100%;border:0;border-radius:13px;min-height:51px;background:linear-gradient(100deg,#078cff,#00c9df);color:#001421;font-size:12px;font-weight:900;letter-spacing:1.1px;cursor:pointer}
+.btn:disabled{opacity:.55;cursor:wait}
+.notice{display:flex;gap:11px;padding:14px;margin-top:19px;border:1px solid #5b4a2c;background:#211d16;border-radius:13px}
+.notice-icon{font-size:18px}
+.notice strong{display:block;font-size:11px;color:#ffd17a;margin:1px 0 6px}
+.notice p{font-size:11px;line-height:1.6;color:#b5a88e;margin:0}
+.msg{display:none;margin-top:14px;padding:13px;border-radius:12px;background:#101d2c;border:1px solid #29415c;color:#bcd0e5;font-size:12px;line-height:1.6;overflow-wrap:anywhere}
+.msg.show{display:block}
+.keybox{display:none;margin-top:18px;padding:16px;border:1px solid #087f77;border-radius:14px;background:#062b2b;text-align:center}
+.keybox.show{display:block}
+.keylabel{font-size:9px;letter-spacing:2px;color:#78dcd0;margin-bottom:10px}
+.key{font-family:monospace;font-size:20px;font-weight:800;letter-spacing:2px;overflow-wrap:anywhere;color:#b7fff0}
+.copy{margin-top:13px;padding:10px 17px;border-radius:9px;border:1px solid #1c9f91;background:#0b4c49;color:#dffff9;font-weight:800;cursor:pointer}
+.timer{margin-top:10px;font-size:11px;color:#9cd7cc}
+.footer{text-align:center;color:#61758e;font-size:9px;letter-spacing:1.7px;margin-top:19px}
 </style>
 </head>
 <body>
-<main class="page">
-  <header class="header">
-    <div class="logo">V</div>
-    <h1 class="brand">AYASH SENSY PRO</h1>
-    <p class="tagline">SECURE ACCESS KEY SERVER</p>
-  </header>
-  <div class="stepper" aria-label="Step 1 of 1">
-    <span class="step-number">1</span>
-    <span class="step-label">STEP 1 OF 1</span>
-    <span class="step-line"></span>
-    <span class="step-done">✓</span>
+<main class="wrap">
+<header class="top">
+  <div class="logo">A</div>
+  <p class="brand">AYASH SENSY PRO</p>
+  <p class="sub">SECURE ACCESS KEY SERVER</p>
+</header>
+<section class="card">
+  <div class="eyebrow">KEY VERIFICATION</div>
+  <div class="status">✓</div>
+  <h1>Generate Your Access Key</h1>
+  <p class="desc">Create a secure access key to continue to verification. Press the button below to request your key.</p>
+  <button class="btn" id="generateBtn" type="button">GENERATE ACCESS KEY</button>
+  <div class="msg" id="message" role="status" aria-live="polite"></div>
+  <div class="keybox" id="keybox">
+    <div class="keylabel">YOUR ACCESS KEY</div>
+    <div class="key" id="keyValue"></div>
+    <button class="copy" id="copyBtn" type="button">COPY ACCESS KEY</button>
+    <div class="timer" id="timer">Valid for 03:00</div>
   </div>
-
-  <section class="card">
-    <h2>Generate Your<br>Access Key</h2>
-    <p class="description">Request your Ayash Sensy Pro access page. Tap below to continue.</p>
-    <ul class="features">
-      <li><span class="arrow">➜</span><span>One-step continuation</span></li>
-      <li><span class="arrow">➜</span><span>Ayash Sensy Pro</span></li>
-      <li><span class="arrow">➜</span><span>Opens your assigned secure link</span></li>
-    </ul>
-    <div class="warning">
-      <span class="warning-icon">⚠️</span>
-      <div>
-        <div class="warning-title">Security Notice</div>
-        <p class="warning-copy">A unique secure link will be created for each request. Continue only if you trust the destination.</p>
-      </div>
-    </div>
-    <button class="continue" id="continueBtn" type="button">CONTINUE TO STEP →</button>
-    <div class="message" id="message" role="status" aria-live="polite"></div>
-    <p class="hint">Tap Continue to create your unique secure link.</p>
-  </section>
-  <footer class="footer">AYASH SENSY PRO · SECURE ACCESS</footer>
+  <div class="notice">
+    <span class="notice-icon">⚠️</span>
+    <div><strong>Security Notice</strong><p>Never share your access key or admin credentials. Keys must be created and checked by the secure server.</p></div>
+  </div>
+</section>
+<footer class="footer">AYASH SENSY PRO · SECURE ACCESS</footer>
 </main>
-
 <script>
 const WORKER_URL = "https://ayashsiri-key-api.ayaskanta98.workers.dev";
-const button = document.getElementById("continueBtn");
+const RETURN_URL = "https://ayashsiri.github.io/Ayash-Verification/";
+const params = new URLSearchParams(window.location.search);
+const linkToken = params.get("token") || "";
+const button = document.getElementById("generateBtn");
 const message = document.getElementById("message");
+const keybox = document.getElementById("keybox");
+const keyValue = document.getElementById("keyValue");
+const timer = document.getElementById("timer");
+let countdown = null;
 
-function showMessage(text) {
-  message.textContent = text;
-  message.classList.add("show");
+function showMessage(text){message.textContent=text;message.classList.add("show")}
+function stopTimer(){if(countdown){clearInterval(countdown);countdown=null}}
+function startTimer(seconds){
+  stopTimer();let left=seconds;
+  const update=()=>{
+    const m=String(Math.floor(left/60)).padStart(2,"0");
+    const s=String(left%60).padStart(2,"0");
+    timer.textContent=`Valid for ${m}:${s}`;
+    if(left<=0){stopTimer();timer.textContent="Key expired. Return to verification and generate a fresh link."}
+    left--;
+  };
+  update();countdown=setInterval(update,1000);
 }
 
-button.addEventListener("click", async () => {
-  button.disabled = true;
-  button.textContent = "PLEASE WAIT…";
-  showMessage("Creating your unique secure link…");
-
-  try {
-    const response = await fetch(`${WORKER_URL}/api/links/create`, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-        "Accept": "application/json"
-      },
-      body: JSON.stringify({})
+button.addEventListener("click",async()=>{
+  if(!linkToken){showMessage("Access Token Missing. Please open the latest Vplink generated by the Ayash Verification page. The URL must contain ?token= followed by your unique token.");return}
+  if(!WORKER_URL || !WORKER_URL.startsWith("https://")){showMessage("Cloudflare Worker URL is not configured.");return}
+  button.disabled=true;button.textContent="GENERATING…";keybox.classList.remove("show");showMessage("Contacting secure key server…");
+  try{
+    const response=await fetch(`${WORKER_URL}/api/keys/generate`,{
+      method:"POST",
+      headers:{"Content-Type":"application/json","Accept":"application/json"},
+      body:JSON.stringify({token:linkToken})
     });
-
-    const data = await response.json().catch(() => ({}));
-
-    if (!response.ok || data.success !== true ||
-        typeof data.short_url !== "string" ||
-        !/^https:\/\/\S+$/i.test(data.short_url)) {
-      throw new Error(data.error || data.details || `Server error (${response.status})`);
+    const data=await response.json().catch(()=>({}));
+    if(!response.ok || data.success!==true || typeof data.key!=="string"){
+      throw new Error(data.error || `Key server error (${response.status})`);
     }
-
-    showMessage("Unique secure link created. Opening Vplink…");
-    window.location.assign(data.short_url);
-  } catch (error) {
-    showMessage(`Could not create link: ${error.message || "Please try again."}`);
-    button.disabled = false;
-    button.textContent = "TRY AGAIN →";
+    keyValue.textContent=data.key;
+    keybox.classList.add("show");
+    showMessage("Your access key has been generated. Copy it and return to the verification page.");
+    startTimer(Number(data.expires_in)||180);
+    button.textContent="KEY GENERATED";
+  }catch(error){
+    showMessage(`Unable to generate key: ${error.message||"Please try again with a fresh Vplink."}`);
+    button.disabled=false;button.textContent="TRY AGAIN";
   }
 });
+
+document.getElementById("copyBtn").addEventListener("click",async()=>{
+  try{await navigator.clipboard.writeText(keyValue.textContent);document.getElementById("copyBtn").textContent="COPIED ✓"}
+  catch{showMessage("Copy is not available in this browser. Please select and copy the key manually.")}
+});
+if(!linkToken){
+  showMessage("Access Token Missing. This page must be opened using the unique Vplink generated by the Ayash Verification page. TOKEN NOT FOUND — Open the latest Vplink URL.");
+}
 </script>
 </body>
-</html>
 </html>
