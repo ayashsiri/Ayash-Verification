@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#030b18">
+<title>Ayash Sensy Pro | Secure Access Key Server</title>
+<style>
+:root{
+  --bg:#030b18;--panel:#0d1e31;--panel-border:#123d4c;
+  --cyan:#00e3dc;--cyan2:#00cdbf;--text:#dbe7f4;
+  --muted:#71839a;--dim:#52647b;--gold:#f7c34b;
+}
+*{box-sizing:border-box}
+html{min-height:100%;background:var(--bg)}
+body{
+  margin:0;min-height:100vh;color:var(--text);
+  background:radial-gradient(ellipse at 50% 13%,#09253a 0%,#041323 34%,#030b18 72%);
+  font-family:"Courier New",ui-monospace,monospace;letter-spacing:1.35px;
+}
+.page{width:min(100%,520px);margin:0 auto;padding:34px 20px 30px}
+.header{text-align:center;margin-bottom:28px}
+.logo{
+  width:90px;height:90px;margin:0 auto 18px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  border:1px solid #104c59;color:var(--cyan);
+  background:radial-gradient(circle,#0a2738 0%,#061726 65%,#04111f 100%);
+  box-shadow:0 0 28px #00e3dc18,inset 0 0 22px #00e3dc0c;
+  font:900 62px/1 Arial,sans-serif;text-shadow:0 0 18px #00e3dc55;
+}
+.brand{font-size:18px;letter-spacing:4px;font-weight:700;margin:0 0 9px}
+.tagline{font-size:8px;letter-spacing:3px;color:#657890;margin:0}
+.stepper{display:flex;align-items:center;gap:12px;margin:0 0 28px;padding:0 1px}
+.step-number,.step-done{
+  flex:0 0 30px;width:30px;height:30px;border-radius:50%;
+  display:grid;place-items:center;font-size:12px
+}
+.step-number{border:2px solid var(--cyan);color:var(--cyan)}
+.step-done{border:2px solid #314a64;color:#b5c6d9;font-size:15px}
+.step-label{white-space:nowrap;font-size:8px;letter-spacing:2px;color:#8b9aaf}
+.step-line{height:1px;flex:1;background:#38516a}
+.card{
+  padding:23px 20px 18px;border:1px solid var(--panel-border);
+  border-radius:22px;background:linear-gradient(145deg,#102238 0%,#0b1b2d 100%);
+  box-shadow:0 18px 45px #0005,inset 0 1px #ffffff08;
+}
+h2{font-size:15px;line-height:1.42;letter-spacing:1.8px;margin:0 0 17px;font-weight:700}
+.description{font-size:9px;line-height:2.15;letter-spacing:1.25px;color:#71839a;margin:0 0 21px}
+.features{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:14px}
+.features li{display:flex;align-items:flex-start;gap:12px;color:#8192a8;font-size:9px;line-height:1.85}
+.arrow{font-family:Arial,sans-serif;color:var(--cyan);font-size:18px;line-height:15px;font-weight:bold}
+.warning{
+  display:flex;gap:11px;align-items:flex-start;padding:14px 12px;
+  border:1px solid #28394b;border-radius:15px;background:#151d29;
+  margin:0 0 20px;box-shadow:inset 0 1px #ffffff05
+}
+.warning-icon{font-family:Arial,sans-serif;font-size:18px;line-height:1}
+.warning-title{color:var(--gold);font-size:9px;letter-spacing:1.3px;margin:1px 0 7px;font-weight:bold}
+.warning-copy{font-size:8px;line-height:1.85;letter-spacing:1.05px;color:#8795a8;margin:0}
+.continue{
+  width:100%;min-height:52px;border:0;border-radius:30px;cursor:pointer;
+  color:#00151d;background:linear-gradient(100deg,#08c7df 0%,#00d5b4 100%);
+  font-family:Arial,sans-serif;font-size:11px;font-weight:900;letter-spacing:1.15px;
+  box-shadow:0 7px 24px #00d9c52b;transition:transform .15s,filter .15s
+}
+.continue:active{transform:scale(.985);filter:brightness(.94)}
+.continue:disabled{opacity:.65;cursor:wait}
+.hint{text-align:center;color:#63758c;font-size:8px;letter-spacing:1px;margin:14px 0 0}
+.message{display:none;margin-top:13px;padding:11px 12px;border:1px solid #25485a;border-radius:11px;color:#b8c9d9;font-size:9px;line-height:1.7;overflow-wrap:anywhere}
+.message.show{display:block}
+.footer{text-align:center;color:#3d526a;font-size:8px;letter-spacing:2px;margin-top:24px}
+@media(max-width:360px){.page{padding:25px 15px}.card{padding:20px 16px}.brand{font-size:16px}.logo{width:82px;height:82px}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="header">
+    <div class="logo">V</div>
+    <h1 class="brand">AYASH SENSY PRO</h1>
+    <p class="tagline">SECURE ACCESS KEY SERVER</p>
+  </header>
+
+  <div class="stepper" aria-label="Step 1 of 1">
+    <span class="step-number">1</span>
+    <span class="step-label">STEP 1 OF 1</span>
+    <span class="step-line"></span>
+    <span class="step-done">✓</span>
+  </div>
+
+  <section class="card">
+    <h2>Generate Your<br>Access Key</h2>
+    <p class="description">Request your Ayash Sensy Pro access page. Tap below to continue.</p>
+
+    <ul class="features">
+      <li><span class="arrow">➜</span><span>One-step continuation</span></li>
+      <li><span class="arrow">➜</span><span>Ayash Sensy Pro</span></li>
+      <li><span class="arrow">➜</span><span>Opens your assigned secure link</span></li>
+    </ul>
+
+    <div class="warning">
+      <span class="warning-icon">⚠️</span>
+      <div>
+        <div class="warning-title">Security Notice</div>
+        <p class="warning-copy">Only continue if you trust the destination website. Your assigned link is retrieved from the secure location server.</p>
+      </div>
+    </div>
+
+    <button class="continue" id="continueBtn">CONTINUE TO STEP →</button>
+    <div class="message" id="message" role="status" aria-live="polite"></div>
+    <p class="hint">Tap Continue to get your assigned link.</p>
+  </section>
+  <footer class="footer">AYASH SENSY PRO · SECURE ACCESS</footer>
+</main>
+
+<script>
+/*
+  Add your deployed Cloudflare Worker URL here.
+  Example: https://your-worker.your-subdomain.workers.dev
+*/
+const WORKER_URL = "YOUR_CLOUDFLARE_WORKER_URL";
+
+const button = document.getElementById("continueBtn");
+const message = document.getElementById("message");
+
+button.addEventListener("click", async () => {
+  if (!WORKER_URL.startsWith("https://")) {
+    message.textContent = "Cloudflare Worker URL abhi set nahi hai. index.html mein WORKER_URL update karein.";
+    message.classList.add("show");
+    return;
+  }
+
+  button.disabled = true;
+  button.textContent = "PLEASE WAIT…";
+  message.textContent = "Connecting to secure server…";
+  message.classList.add("show");
+
+  try {
+    const response = await fetch(`${WORKER_URL}/api/continue`, {
+      method: "GET",
+      headers: { "Accept": "application/json" }
+    });
+    if (!response.ok) throw new Error("Server error");
+    const data = await response.json();
+    if (!data.url || !/^https:\/\//i.test(data.url)) throw new Error("Invalid destination");
+    message.textContent = "Secure link received. Opening…";
+    window.location.href = data.url;
+  } catch (error) {
+    message.textContent = "Server se connection nahi ho paya. Thodi der baad dobara try karein.";
+    button.disabled = false;
+    button.textContent = "TRY AGAIN →";
+  }
+});
+</script>
+</body>
+</html>
